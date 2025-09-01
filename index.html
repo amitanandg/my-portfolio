@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amitanand G Nema - Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        .animate-fade-in {
+            animation: fade-in 0.8s ease-out forwards;
+        }
+        
+        @keyframes fade-in {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .animate-spin-slow {
+            animation: spin 60s linear infinite;
+        }
+        
+        .animate-spin-reverse {
+            animation: spin 40s linear infinite reverse;
+        }
+        
+        .animate-spin-fast {
+            animation: spin 20s linear infinite;
+        }
+        
+        @keyframes spin {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        
+        .scroll-smooth {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-900 scroll-smooth">
+    <!-- Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-white/90 backdrop-blur-sm shadow-sm">
+        <nav class="max-w-6xl mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="text-xl font-light tracking-tight">AG</div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#about" class="text-sm font-normal text-gray-800 hover:text-black transition-all duration-200 hover:-translate-y-0.5">About</a>
+                    <a href="#skills" class="text-sm font-normal text-gray-800 hover:text-black transition-all duration-200 hover:-translate-y-0.5">Skills</a>
+                    <a href="#experience" class="text-sm font-normal text-gray-800 hover:text-black transition-all duration-200 hover:-translate-y-0.5">Experience</a>
+                    <a href="#projects" class="text-sm font-normal text-gray-800 hover:text-black transition-all duration-200 hover:-translate-y-0.5">Projects</a>
+                    <a href="#contact" class="text-sm font-normal text-gray-800 hover:text-black transition-all duration-200 hover:-translate-y-0.5">Contact</a>
+                    <a href="#contact" class="bg-black text-white px-6 py-2 text-sm font-normal hover:bg-gray-800 transition-all duration-200 hover:scale-105">Contact</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="min-h-screen flex items-center justify-center bg-white relative overflow-hidden">
+        <!-- Abstract rotating graphic -->
+        <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 opacity-5">
+            <div class="w-96 h-96 border border-gray-300 rounded-full animate-spin-slow">
+                <div class="w-64 h-64 border border-gray-400 rounded-full absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 animate-spin-reverse">
+                    <div class="w-32 h-32 border border-gray-500 rounded-full absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 animate-spin-fast"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="max-w-6xl mx-auto px-6 text-center relative z-10">
+            <div class="space-y-8 animate-fade-in">
+                <h1 class="text-3xl md:text-5xl font-bold tracking-tight text-black leading-tight">
+                    Amitanand G Nema
+                </h1>
+                <h2 class="text-2xl md:text-3xl font-light text-gray-600 tracking-wide">
+                    Program Manager | Innovation Leader
+                </h2>
+                <p class="text-xl md:text-2xl font-light text-gray-800 max-w-4xl mx-auto leading-relaxed">
+                    Transforming Complex Challenges into Strategic Solutions
+                </p>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+                    26+ years of experience in New Product Development and Systematic Innovation
+                </p>
+                <div class="pt-8">
+                    <a href="#about" class="bg-black text-white px-8 py-3 text-sm font-normal hover:bg-gray-800 transition-all duration-300 hover:scale-105">
+                        Explore My Journey
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll indicator -->
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <div class="w-6 h-10 border-2 border-gray-400 rounded-full flex justify-center">
+                <div class="w-1 h-3 bg-gray-400 rounded-full mt-2 animate-pulse"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div class="space-y-8">
+                    <h2 class="text-2xl md:text-3xl font-bold text-black leading-tight">About Me</h2>
+                    <p class="text-lg text-gray-700 leading-relaxed">
+                        A seasoned Program Manager with 26 years of progressive experience in automotive and industrial sectors. Known for implementing TRIZ techniques to solve complex issues and achieve strategic business objectives, enhancing overall project performance and quality.
+                    </p>
+                    <div class="space-y-6">
+                        <h3 class="text-lg font-bold text-black">Key Achievements</h3>
+                        <ul class="space-y-4">
+                            <li class="flex items-start space-x-3">
+                                <div class="w-2 h-2 bg-black rounded-full mt-2.5 flex-shrink-0"></div>
+                                <span class="text-gray-700">Managed $3M+ budget portfolios effectively</span>
+                            </li>
+                            <li class="flex items-start space-x-3">
+                                <div class="w-2 h-2 bg-black rounded-full mt-2.5 flex-shrink-0"></div>
+                                <span class="text-gray-700">Improved Solutions Delivery efficiency by 20%</span>
+                            </li>
+                            <li class="flex items-start space-x-3">
+                                <div class="w-2 h-2 bg-black rounded-full mt-2.5 flex-shrink-0"></div>
+                                <span class="text-gray-700">Led teams across four continents</span>
+                            </li>
+                            <li class="flex items-start space-x-3">
+                                <div class="w-2 h-2 bg-black rounded-full mt-2.5 flex-shrink-0"></div>
+                                <span class="text-gray-700">Achieved 15% profitability improvement through global sourcing</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-8">
+                    <div class="text-center p-8 bg-white rounded-sm">
+                        <div class="text-4xl font-light text-black mb-2">26+</div>
+                        <div class="text-gray-600 text-sm uppercase tracking-wide">Years Experience</div>
+                    </div>
+                    <div class="text-center p-8 bg-white rounded-sm">
+                        <div class="text-4xl font-light text-black mb-2">150+</div>
+                        <div class="text-gray-600 text-sm uppercase tracking-wide">Projects Managed</div>
+                    </div>
+                    <div class="text-center p-8 bg-white rounded-sm">
+                        <div class="text-4xl font-light text-black mb-2">6</div>
+                        <div class="text-gray-600 text-sm uppercase tracking-wide">Certifications</div>
+                    </div>
+                    <div class="text-center p-8 bg-white rounded-sm">
+                        <div class="text-4xl font-light text-black mb-2">$3M+</div>
+                        <div class="text-gray-600 text-sm uppercase tracking-wide">Budget Managed</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-24 bg-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-2xl md:text-3xl font-bold text-black leading-tight mb-6">Core Competencies</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+                    A comprehensive skill set developed through 26 years of progressive experience in program management and innovation.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div class="space-y-6">
+                    <h3 class="text-lg font-bold text-black tracking-wide">Program Management</h3>
+                    <div class="space-y-4">
+                        <div class="group">
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-gray-700 font-normal">Global Project Management</span>
+                            </div>
+                            <div class="w-full bg-gray-200 h-0.5">
+                                <div class="bg-black h-0.5 transition-all duration-1000 group-hover:bg-gray-800" style="width: 85%;"></div>
+                            </div>
+                        </div>
+                        <div class="group">
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-gray-700 font-normal">New Product Development</span>
+                            </div>
+                            <div class="w-full bg-gray-200 h-0.5">
+                                <div class="bg-black h-0.5 transition-all duration-1000 group-hover:bg-gray-800" style="width: 90%;"></div>
+                            </div>
+                        </div>
+                        <div class="group">
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-gray-700 font-normal">Risk Management</span>
+                            </div>
+                            <div class="w-full bg-gray-200 h-0.5">
+                                <div class="bg-black h-0.5 transition-all duration-1000 group-hover:bg-gray-800" style="width: 95%;"></div>
+                            </div>
+                        </div>
+                        <div class="group">
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-gray-700 font-normal">Innovation Management</span>
+                            </div>
+                            <div class="w-full bg-gray-200 h-0.5">
+                                <div class="bg-black h-0.5 transition-all duration-1000 group-hover:bg-gray-800" style="width: 90%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="space-y-6">
+                    <h3 class="text-lg font-bold text-black tracking-wide">Technical Expertise</h3>
+                    <div class="space-y-4">
+                        <div class="group">
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-gray-700 font-normal">TRIZ Problem Solving</span>
+                            </div>
+                            <div class="w-full bg-gray-200 h-0.5">
+                                <div class="bg-black h-0.5 transition-all duration-1000 group-hover:bg-gray-800" style="width: 85%;"></div>
+                            </div>
+                        </div>
+                        <div class="group">
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-gray-700 font-normal">Vehicle Systems Engineering</span>
+                            </div>
+                            <div class="w-full bg-gray-200 h-0.5">
+                                <div class="bg-black h-0.5 transition-all duration-1000 group-hover:bg-gray-800" style="width: 90%;"></div>
+                            </div>
+                        </div>
+                        <div class="group">
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-gray-700 font-normal">Quality Function Deployment</span>
+                            </div>
+                            <div class="w-full bg-gray-200 h-0.5">
+                                <div class="bg-black h-0.5 transition-all duration-1000 group-hover:bg-gray-800" style="width: 95%;"></div>
+                            </div>
+                        </div>
+                        <div class="group">
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-gray-700 font-normal">Six-Sigma Green Belt</span>
+                            </div>
+                            <div class="w-full bg-gray-200 h-0.5">
+                                <div class="bg-black h-0.5 transition-all duration-1000 group-hover:bg-gray-800" style="width: 90%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-16 bg-gray-50 p-8 rounded-sm">
+                <h3 class="text-lg font-bold text-black mb-6 text-center">Professional Certifications</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="flex items-start space-x-3">
+                        <div class="w-2 h-2 bg-black rounded-full mt-2.5 flex-shrink-0"></div>
+                        <span class="text-gray-700 text-sm">Certified Project Management Professional – PMI (2007-Current)</span>
+                    </div>
+                    <div class="flex items-start space-x-3">
+                        <div class="w-2 h-2 bg-black rounded-full mt-2.5 flex-shrink-0"></div>
+                        <span class="text-gray-700 text-sm">Certified Level-1 TRIZ Practitioner – MATRIZ (2020)</span>
+                    </div>
+                    <div class="flex items-start space-x-3">
+                        <div class="w-2 h-2 bg-black rounded-full mt-2.5 flex-shrink-0"></div>
+                        <span class="text-gray-700 text-sm">Certified Scrum Master – Scrum Alliance (2016)</span>
+                    </div>
+                    <div class="flex items-start space-x-3">
+                        <div class="w-2 h-2 bg-black rounded-full mt-2.5 flex-shrink-0"></div>
+                        <span class="text-gray-700 text-sm">Certified Associate Leadership & Life Coach – NLP Academy (2015)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-24 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-2xl md:text-3xl font-bold text-black leading-tight mb-6">Professional Journey</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+                    26 years of progressive leadership in program management, innovation, and new product development across leading organizations.
+                </p>
+            </div>
+
+            <div class="space-y-12">
+                <div class="bg-white p-8 rounded-sm shadow-sm hover:shadow-md transition-all duration-300">
+                    <div class="flex flex-col lg:flex-row lg:items-start lg:justify-between mb-6">
+                        <div class="flex-1">
+                            <h3 class="text-xl font-bold text-black mb-2">Program Manager - Current Product Management</h3>
+                            <div class="text-lg text-gray-700 mb-1">Case New Holland Industrial Pvt Ltd</div>
+                            <div class="text-sm text-gray-500 mb-4 lg:mb-0">Greater Noida</div>
+                        </div>
+                        <div class="text-sm text-gray-600 font-mono bg-gray-100 px-3 py-1 rounded whitespace-nowrap">
+                            Oct 2017 - Present
+                        </div>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex items-start space-x-3">
+                            <div class="w-2 h-2 bg-black rounded-full mt-2.5 flex-shrink-0"></div>
+                            <span class="text-gray-700 leading-relaxed">Directed CPM Cross Functional Team addressing Customer Field Quality concerns</span>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <div class="w-2 h-2 bg-black rounded-full mt-2.5 flex-shrink-0"></div>
+                            <span class="text-gray-700 leading-relaxed">Achieved strategic objectives for Product Quality measures in 4 out of 5 Product Series</span>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <div class="w-2 h-2 bg-black rounded-full mt-2.5 flex-shrink-0"></div>
+                            <span class="text-gray-700 leading-relaxed">Implemented process improvements enhancing Solutions Delivery efficiency by 20%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-8 rounded-sm shadow-sm hover:shadow-md transition-all duration-300">
+                    <div class="flex flex-col lg:flex-row lg:items-start lg:justify-between mb-6">
+                        <div class="flex-1">
+                            <h3 class="text-xl font-bold text-black mb-2">Head – Program Management</h3>
+                            <div class="text-lg text-gray-700 mb-1">Mahindra & Mahindra Ltd</div>
+                            <div class="text-sm text-gray-500 mb-4 lg:mb-0">Mohali</div>
+                        </div>
+                        <div class="text-sm text-gray-600 font-mono bg-gray-100 px-3 py-1 rounded whitespace-nowrap">
+                            Sep 2015 - Sep 2017
+                        </div>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex items-start space-x-3">
+                            <div class="w-2 h-2 bg-black rounded-full mt-2.5 flex-shrink-0"></div>
+                            <span class="text-gray-700 leading-relaxed">Delivered all New Product Development and New Technology projects</span>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <div class="w-2 h-2 bg-black rounded-full mt-2.5 flex-shrink-0"></div>
+                            <span class="text-gray-700 leading-relaxed">Led Technology Planning and Business Excellence initiatives within R&D</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-16 bg-white p-8 rounded-sm">
+                <h3 class="text-lg font-bold text-black mb-8 text-center">Education</h3>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="text-center">
+                        <div class="text-xl font-light text-black mb-2">PhD</div>
+                        <div class="text-gray-700 mb-1">Research Title: Development of Risk Identification Model in Managing a Project</div>
+                        <div class="text-sm text-gray-500">DAVV, Indore</div>
+                        <div class="text-sm text-gray-400 mt-1">2017</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-xl font-light text-black mb-2">M.Tech</div>
+                        <div class="text-gray-700 mb-1">Mechanical Engineering</div>
+                        <div class="text-sm text-gray-500">IIT Kanpur</div>
+                        <div class="text-sm text-gray-400 mt-1">1999</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-xl font-light text-black mb-2">B.E.</div>
+                        <div class="text-gray-700 mb-1">Mechanical Engineering</div>
+                        <div class="text-sm text-gray-500">GEC Ujjain</div>
+                        <div class="text-sm text-gray-400 mt-1">1997</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-24 bg-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-2xl md:text-3xl font-bold text-black leading-tight mb-6">Featured Projects</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+                    Strategic initiatives that demonstrate innovation, leadership, and measurable business impact across diverse industries.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div class="bg-gray-50 p-8 rounded-sm hover:bg-white hover:shadow-lg transition-all duration-300 group">
+                    <div class="w-full h-48 bg-gradient-to-br from-gray-200 to-gray-300 rounded-sm mb-6 flex items-center justify-center group-hover:from-gray-300 group-hover:to-gray-400 transition-all duration-300">
+                        <div class="text-4xl font-light text-gray-500">T</div>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <h3 class="text-lg font-bold text-black group-hover:text-gray-800 transition-colors duration-300">
+                                Telematics Program Implementation
+                            </h3>
+                            <span class="text-xs text-gray-500 font-mono bg-white px-2 py-1 rounded">2018-2020</span>
+                        </div>
+                        <p class="text-gray-700 leading-relaxed">
+                            Led comprehensive telematics program for Noida-produced tractors with international team collaboration across four continents.
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="text-xs text-gray-600 bg-white px-3 py-1 rounded-full border border-gray-200">IoT</span>
+                            <span class="text-xs text-gray-600 bg-white px-3 py-1 rounded-full border border-gray-200">Telematics</span>
+                            <span class="text-xs text-gray-600 bg-white px-3 py-1 rounded-full border border-gray-200">Cross-functional Leadership</span>
+                        </div>
+                        <div class="pt-4 border-t border-gray-200">
+                            <h4 class="text-sm font-medium text-black mb-2">Impact</h4>
+                            <p class="text-sm text-gray-600">Enhanced product connectivity and customer insights across global markets</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-gray-50 p-8 rounded-sm hover:bg-white hover:shadow-lg transition-all duration-300 group">
+                    <div class="w-full h-48 bg-gradient-to-br from-gray-200 to-gray-300 rounded-sm mb-6 flex items-center justify-center group-hover:from-gray-300 group-hover:to-gray-400 transition-all duration-300">
+                        <div class="text-4xl font-light text-gray-500">O</div>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <h3 class="text-lg font-bold text-black group-hover:text-gray-800 transition-colors duration-300">
+                                Oracle ERP Implementation
+                            </h3>
+                            <span class="text-xs text-gray-500 font-mono bg-white px-2 py-1 rounded">2008-2010</span>
+                        </div>
+                        <p class="text-gray-700 leading-relaxed">
+                            Managed Oracle 11i implementation at two plant locations simultaneously, transitioning from Syteline-7 to a unified global system.
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="text-xs text-gray-600 bg-white px-3 py-1 rounded-full border border-gray-200">Oracle 11i</span>
+                            <span class="text-xs text-gray-600 bg-white px-3 py-1 rounded-full border border-gray-200">ERP Systems</span>
+                            <span class="text-xs text-gray-600 bg-white px-3 py-1 rounded-full border border-gray-200">Change Management</span>
+                        </div>
+                        <div class="pt-4 border-t border-gray-200">
+                            <h4 class="text-sm font-medium text-black mb-2">Impact</h4>
+                            <p class="text-sm text-gray-600">Increased user satisfaction from 45% to 80%, became Cummins Best Practice</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-16">
+                <p class="text-gray-600 mb-6">Interested in learning more about my work and discussing potential collaborations?</p>
+                <a href="http://www.linkedin.com/in/amitanandnema" target="_blank" rel="noopener noreferrer" class="inline-flex items-center bg-black text-white px-8 py-3 text-sm font-normal hover:bg-gray-800 transition-all duration-300 hover:scale-105">
+                    <svg class="w-4 h-4 mr-2" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                    </svg>
+                    Connect on LinkedIn
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-2xl md:text-3xl font-bold text-black leading-tight mb-6">Let's Connect</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+                    Open to discussing new opportunities, collaborations, or sharing insights on program management and innovation.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+                <div class="space-y-8">
+                    <div>
+                        <h3 class="text-lg font-bold text-black mb-6">Get in Touch</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-center space-x-4">
+                                <div class="w-12 h-12 bg-black rounded-full flex items-center justify-center">
+                                    <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <div class="text-sm text-gray-500 uppercase tracking-wide">Email</div>
+                                    <div class="text-gray-800">amitanand.g@gmail.com</div>
+                                </div>
+                            </div>
+
+                            <div class="flex items-center space-x-4">
+                                <div class="w-12 h-12 bg-black rounded-full flex items-center justify-center">
+                                    <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <div class="text-sm text-gray-500 uppercase tracking-wide">LinkedIn</div>
+                                    <a href="http://www.linkedin.com/in/amitanandnema" target="_blank" rel="noopener noreferrer" class="text-gray-800 hover:text-black transition-colors duration-200">
+                                        Connect on LinkedIn
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="flex items-center space-x-4">
+                                <div class="w-12 h-12 bg-black rounded-full flex items-center justify-center">
+                                    <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <div class="text-sm text-gray-500 uppercase tracking-wide">Phone</div>
+                                    <div class="text-gray-800">+91.9008593300</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pt-8 border-t border-gray-200">
+                        <h4 class="text-base font-bold text-black mb-4">Areas of Expertise</h4>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="text-xs text-gray-600 bg-white px-3 py-1 rounded-full border border-gray-200">Program Management</span>
+                            <span class="text-xs text-gray-600 bg-white px-3 py-1 rounded-full border border-gray-200">Innovation</span>
+                            <span class="text-xs text-gray-600 bg-white px-3 py-1 rounded-full border border-gray-200">TRIZ</span>
+                            <span class="text-xs text-gray-600 bg-white px-3 py-1 rounded-full border border-gray-200">NPD</span>
+                            <span class="text-xs text-gray-600 bg-white px-3 py-1 rounded-full border border-gray-200">Leadership</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-8 rounded-sm text-center">
+                    <h3 class="text-lg font-bold text-black mb-6">Ready to Connect?</h3>
+                    <div class="space-y-6">
+                        <p class="text-gray-600 leading-relaxed">
+                            I'd love to hear from you. Whether you're interested in collaboration, have questions about program management, or want to discuss innovation opportunities.
+                        </p>
+                        <div class="bg-gray-50 p-6 rounded-sm">
+                            <div class="flex items-center justify-center mb-4">
+                                <div class="w-16 h-16 bg-black rounded-full flex items-center justify-center">
+                                    <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <h4 class="text-lg font-light text-black mb-2">Let's Connect on LinkedIn</h4>
+                            <p class="text-sm text-gray-600 mb-4">
+                                Drop me a message and let's start a conversation about how we can work together.
+                            </p>
+                            <a href="http://www.linkedin.com/in/amitanandnema" target="_blank" rel="noopener noreferrer" class="inline-flex items-center bg-black text-white px-8 py-3 text-sm font-normal hover:bg-gray-800 transition-all duration-300 hover:scale-105">
+                                <svg class="w-4 h-4 mr-2" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                                </svg>
+                                Connect on LinkedIn
+                            </a>
+                        </div>
+                        <div class="text-sm text-gray-500">
+                            <p>Response time: Usually within 24 hours</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-16">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center space-y-8">
+                <div>
+                    <h3 class="text-2xl font-light tracking-wide mb-2">Amitanand G Nema</h3>
+                    <p class="text-gray-400">Program Manager | Innovation Leader</p>
+                </div>
+
+                <div class="flex justify-center space-x-8">
+                    <a href="mailto:amitanand.g@gmail.com" class="text-gray-400 hover:text-white transition-colors duration-200">
+                        <span class="sr-only">Email</span>
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                        </svg>
+                    </a>
+                    <a href="http://www.linkedin.com/in/amitanandnema" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-white transition-colors duration-200">
+                        <span class="sr-only">LinkedIn</span>
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="border-t border-gray-800 pt-8">
+                    <p class="text-gray-500 text-sm">© 2025 Amitanand G Nema. Designed & Built with precision.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Header background on scroll
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('bg-white/90', 'backdrop-blur-sm', 'shadow-sm');
+            } else {
+                header.classList.remove('bg-white/90', 'backdrop-blur-sm', 'shadow-sm');
+            }
+        });
+    </script>
+</body>
+</html>
